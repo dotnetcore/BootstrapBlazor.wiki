@@ -1,3 +1,5 @@
+### 5.0.15
+
 * !1005 feat(#I37X0J): Enum support localization
 * !1004 feat(#I37WSA): Tab route parameter feature support wasm
 * !1001 feat(#I37WK6): EFCore data access service support page query
